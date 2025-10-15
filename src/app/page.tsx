@@ -27,7 +27,8 @@ export default function Home() {
         }),
       });
       const data = await response.json();
-      return data.output;
+      console.log("🔍 n8n response:", data);
+      return data.output || data.response;
     }
   })
 
@@ -54,7 +55,7 @@ export default function Home() {
     <div className="h-[100svh] flex flex-col">
       <header className="border-b">
         <div className="container mx-auto px-4 h-14 flex items-center justify-between">
-          <div className="font-semibold">Chat</div>
+          <div className="font-semibold">Perpetuum Knowledge Agent - Powered with GraphRAG</div>
         </div>
       </header>
       <main className="flex-1">
